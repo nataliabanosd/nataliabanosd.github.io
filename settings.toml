@@ -105,7 +105,7 @@ footer = ""
 title = "How an East Oakland farm is fighting to feed its community amid rising prices and SNAP cuts"
 description = "On a once-abandoned city-owned lot, a food justice group is feeding working families and neighbors while trying to stay afloat as its pandemic-era funding runs out."
 url = "https://nataliabanosd.github.io/freedom-farm-/"
-image = 
+image = "media/IMG_6101.CR2"
 date = "December 2026"
 category = "Multimedia Journalism"
 
@@ -268,9 +268,9 @@ photos = [
 # ============================================================
 
 [colors]
-accent = "#EBDDC0"       # e.g. "#c9401a"  (find codes at htmlcolorcodes.com)
-background = "#FAF5E6"   # e.g. "#fffdf5"
-text = ""         # e.g. "#222222"
+accent = "#D0566A"       # soft maroon
+background = "#0D0D0D"   # near-black
+text = "#E6E3E1"         # light warm gray
 
 [fonts]
 # Any font from fonts.google.com — just write its name.
