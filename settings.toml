@@ -102,6 +102,14 @@ footer = ""
 
 # ── Published stories: give them a url and they link out ────
 [[work]]
+title = "How an East Oakland farm is fighting to feed its community amid rising prices and SNAP cuts"
+description = "On a once-abandoned city-owned lot, a food justice group is feeding working families and neighbors while trying to stay afloat as its pandemic-era funding runs out."
+url = "https://nataliabanosd.github.io/freedom-farm-/"
+image = 
+date = "December 2026"
+category = "Multimedia Journalism"
+
+[[work]]
 title = "Photo Gallery: Fans shower the champion Golden State Valkyries with love and gratitude at victory parade"
 description = "The Golden State Valkyries made history in becoming the fasting rising star in WNBA history when they won the league championship on Saturday."
 url = "https://oaklandnorth.net/2026/11/04/victory-parade-fans-shower-the-champion-golden-state-valkyries-with-love-and-gratitude/"
@@ -161,7 +169,7 @@ title = "The data behind Brown’s highest governing body"
 description = "The Herald explored the career and educational backgrounds, composition and political activity of the Corporation’s members."
 url = "https://projects.browndailyherald.com/2025/11/06/corporation-by-the-numbers/"
 image = "media/universityhall.jpg"
-date = "December 2026"
+date = "December 2025"
 category = "Data Journalism"
 outlet = "The Brown Daily Herald"
 
